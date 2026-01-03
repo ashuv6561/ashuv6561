@@ -1,5 +1,7 @@
 # 💫 About Me:
-Data Analyst with hands-on experience in SQL, Power BI, and Python for data analysis and visualization. Built interactive dashboards, analyzed large
+I’m Akhilesh, a proactive Python enthusiast from Uttar Pradesh. I specialize in algorithmic problem solving, debugging, and code optimization, with a strong focus on recursion and prime number logic. I enjoy building user‑friendly, customizable programs that deliver clear input/output, and I’m comfortable troubleshooting environments, package installations, and libraries like Pillow.
+Curious and detail‑oriented, I thrive on stepwise learning, minimal working examples, and iterative refinement. My goal is to master Python deeply while applying mathematical logic to create scalable, efficient solutions
+
 
 
 ## 🌐 Socials:
